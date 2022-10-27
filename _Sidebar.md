@@ -1,5 +1,5 @@
 [Environment setup for MXNet](https://github.com/Victor4869/open-alcnet/wiki/Environment-setup-for-MXNet)
-1. [Install Ubuntu 20.04](#scrollTo=2YZ-CFWf2JXN)
+1. [Install Ubuntu 20.04](https://github.com/Victor4869/open-alcnet/wiki/Environment-setup-for-MXNet#1-install-ubuntu-2004)
 
 2. [Install CUDA, CUDNN and NCCL](#scrollTo=2iahSIZCBWmt)
 
