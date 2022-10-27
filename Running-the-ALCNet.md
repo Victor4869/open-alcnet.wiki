@@ -68,19 +68,33 @@ Then cd to the location of the script, and change the location as required.
 ```
 cd open-alcnet
 ```
-The command for training the network:
-
+## Training
 ```
-python train_alcnet.py --dataset 'sirst' --net-choice 'MPCMResNetFPN' --train-split 'train' --val-split 'val' --epochs 2 --batch-size 1 --test-batch-size 16
+# Training ALCNet, change the file location and parameter if needed
+python train_alcnet.py \
+--dataset 'sirst' --net-choice 'MPCMResNetFPN' --pyramid-mode 'Dec' \
+--scale-mode 'Multiple' --pyramid-fuse 'bottomuplocal' \
+--r 1 --blocks 4 \
+--train-split 'train' --val-split 'val' \
+--batch-size 5 --test-batch-size 32 --epochs 50
 ```
 
-The command for saving the predicted images for visualization:
-
+## Evaluation
 ```
-python visualize_local_contrast_networks.py --dataset 'sirst' --net-choice 'MPCMResNetFPN' --val-split 'test' --test-batch-size 16 --eval --resume '~/alcnet/params/BottomUpLocal_r_1_b_4_0.7614.params'
+# Load a saved model and evaluate, change the file location and parameter if needed
+python "train_alcnet.py" \
+--dataset 'sirst' \
+--val-split 'test' --test-batch-size 32 --eval \
+--resume '~/params/BottomUpLocal_r_1_b_4_0.7614.params'
 ```
-
-You can add or change the arguments and values as needed.
+## Save image for visualisation
+```
+# Load a saved model and save the inference images, change the file location and parameter if needed
+python visualize_local_contrast_networks.py \
+--dataset 'sirst' \
+--val-split 'test' --test-batch-size 32 --eval \
+--resume '~/params/BottomUpLocal_r_1_b_4_0.7614.params'
+```
 
 
 # 3. Running in Colab
