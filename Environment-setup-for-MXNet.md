@@ -1,5 +1,4 @@
 1. Install Ubuntu 20.04
-
 There are many tutorials about how to install the Ubuntu system available, here are some simple steps to install Ubuntu through a USB boot drive.
 
 Download Ubuntu 20.04 LTS image file here: https://releases.ubuntu.com/focal/
