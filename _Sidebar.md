@@ -3,7 +3,7 @@
 
 2. [Install CUDA, CUDNN and NCCL](https://github.com/Victor4869/open-alcnet/wiki/Environment-setup-for-MXNet#2-install-cuda-cudnn-and-nccl)
 
-3. [Install Anaconda and create a virtual environment for MXNet](https://github.com/Victor4869/open-alcnet/wiki/Environment-setup-for-MXNet#1-install-ubuntu-2004)
+3. [Install Anaconda and create a virtual environment for MXNet](https://github.com/Victor4869/open-alcnet/wiki/Environment-setup-for-MXNet#3-install-anaconda-and-create-a-virtual-environment-for-mxnet)
 
 
 [Running the ALCNet](#scrollTo=goJ5qUGY3tKK)
