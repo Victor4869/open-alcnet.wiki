@@ -85,6 +85,8 @@ You can add or change the arguments and values as needed.
 
 # 3. Running in Colab
 
+## Install necessary packages
+
 ```
 # Uninstall pytorch to avoid conflict with MXNet
 !pip uninstall torch
