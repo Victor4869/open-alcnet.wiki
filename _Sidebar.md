@@ -1,5 +1,4 @@
-[Environment setup for MXNet](env_setup)
-
+[Environment setup for MXNet](Environment setup for MXNet)
 1. [Install Ubuntu 20.04](#scrollTo=2YZ-CFWf2JXN)
 
 2. [Install CUDA, CUDNN and NCCL](#scrollTo=2iahSIZCBWmt)
