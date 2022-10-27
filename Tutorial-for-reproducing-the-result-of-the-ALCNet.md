@@ -3,20 +3,18 @@ This tutorial documents the procedure to reproduce the result of the ALCNet. Whi
 \
 Below is a list of the content for easier navigation.
 
+[Environment setup for MXNet](https://github.com/Victor4869/open-alcnet/wiki/Environment-setup-for-MXNet)
+1. [Install Ubuntu 20.04](Environment-setup-for-MXNet#1-install-ubuntu-2004)
 
-1.   [Environment setup for MXNet](#scrollTo=pT3u99K7BKTM)
+2. [Install CUDA, CUDNN and NCCL](Environment-setup-for-MXNet#2-install-cuda-cudnn-and-nccl)
 
->>  1.1   [Install Ubuntu 20.04](#scrollTo=2YZ-CFWf2JXN)
-
->> 1.2   [Install CUDA, CUDNN and NCCL](#scrollTo=2iahSIZCBWmt)
-
->>  1.3   [Install Anaconda and create environment for MXNet](#scrollTo=WPpYKqv63KAT)
+3. [Install Anaconda and create a virtual environment for MXNet](Environment-setup-for-MXNet#3-install-anaconda-and-create-a-virtual-environment-for-mxnet)
 
 
-2.   [Running the ALCNet](#scrollTo=goJ5qUGY3tKK)
+[Running the ALCNet](Running-the-ALCNet)
 
->>  2.1   [Understanding the scripts](#scrollTo=AfctfQlh5Zy1)
+1.  [Understanding the scripts](Running-the-ALCNet#1-understanding-the-scripts)
 
->>  2.2   [Runing in local host](#scrollTo=ISpsl2Mz7dbo)
+2.  [Running in local host](Running-the-ALCNet#2-running-in-local-host)
 
->>  2.3   [Runing in Colab](#scrollTo=ulViPSAk8FuA)
+3.  [Running in Colab](Running-the-ALCNet#3-running-in-colab)
