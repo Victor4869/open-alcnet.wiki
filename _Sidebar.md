@@ -1,0 +1,16 @@
+[Environment setup for MXNet](#scrollTo=pT3u99K7BKTM)
+
+1. [Install Ubuntu 20.04](#scrollTo=2YZ-CFWf2JXN)
+
+2. [Install CUDA, CUDNN and NCCL](#scrollTo=2iahSIZCBWmt)
+
+3. [Install Anaconda and create environment for MXNet](#scrollTo=WPpYKqv63KAT)
+
+
+[Running the ALCNet](#scrollTo=goJ5qUGY3tKK)
+
+1.   [Understanding the scripts](#scrollTo=AfctfQlh5Zy1)
+
+2.  [Runing in local host](#scrollTo=ISpsl2Mz7dbo)
+
+3.  [Runing in Colab](#scrollTo=ulViPSAk8FuA)
