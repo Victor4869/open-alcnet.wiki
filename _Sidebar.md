@@ -1,5 +1,7 @@
 *Wiki in construction*
 
+[Tutorial for reproducing the result of the ALCNet](Tutorial-for-reproducing-the-result-of-the-ALCNet)
+
 [Environment setup for MXNet](https://github.com/Victor4869/open-alcnet/wiki/Environment-setup-for-MXNet)
 1. [Install Ubuntu 20.04](Environment-setup-for-MXNet#1-install-ubuntu-2004)
 
