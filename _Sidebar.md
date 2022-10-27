@@ -1,4 +1,4 @@
-[Environment setup for MXNet](#scrollTo=pT3u99K7BKTM)
+[Environment setup for MXNet](env_setup)
 
 1. [Install Ubuntu 20.04](#scrollTo=2YZ-CFWf2JXN)
 
