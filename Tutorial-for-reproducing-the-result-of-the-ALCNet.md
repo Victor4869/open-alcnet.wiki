@@ -1,6 +1,3 @@
-Wiki in construction
-# Tutorial for reproducing the result of the ALCNet
-
 This tutorial documents the procedure to reproduce the result of the ALCNet. Which includes details of setting up the system environment for the GPU version of MXNet in the Ubuntu system. Furthermore, a brief explanation of the scripts for ALCNet will be presented. In addition, example commands for running the training and visualization scripts in the local host and Google Colab are also provided.
 
 \
