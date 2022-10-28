@@ -69,31 +69,42 @@ Then cd to the location of the script, and change the location as required.
 cd open-alcnet
 ```
 ## Training
+Train a new model
 ```
-# Training ALCNet, change the file location and parameter if needed
-python train_alcnet.py \
---dataset 'sirst' --net-choice 'MPCMResNetFPN' --pyramid-mode 'Dec' \
---scale-mode 'Multiple' --pyramid-fuse 'bottomuplocal' \
---r 1 --blocks 4 \
---train-split 'train' --val-split 'val' \
---batch-size 5 --test-batch-size 32 --epochs 50
+python train_alcnet.py^
+ --dataset sirst --net-choice MPCMResNetFPN --pyramid-mode Dec^
+ --scale-mode Multiple --pyramid-fuse bottomuplocal^
+ --r 1 --blocks 4^
+ --val-split val --batch-size 2 --test-batch-size 8 --epochs 200
+```
+
+Train a saved model
+```
+python train_alcnet.py^
+ --dataset sirst --net-choice MPCMResNetFPN --pyramid-mode Dec^
+ --scale-mode Multiple --pyramid-fuse bottomuplocal^
+ --r 1 --blocks 4^
+ --val-split val --batch-size 2 --test-batch-size 8 --epochs 200^
+ --resume ~/params/BottomUpLocal_r_1_b_4_0.7614.params
 ```
 
 ## Evaluation
 ```
-# Load a saved model and evaluate, change the file location and parameter if needed
-python "train_alcnet.py" \
---dataset 'sirst' \
---val-split 'test' --test-batch-size 32 --eval \
---resume '~/params/BottomUpLocal_r_1_b_4_0.7614.params'
+python train_alcnet.py^
+ --dataset sirst --net-choice MPCMResNetFPN --pyramid-mode Dec^
+ --scale-mode Multiple --pyramid-fuse bottomuplocal^
+ --r 1 --blocks 4^
+ --val-split val --test-batch-size 8 --eval^
+ --resume ~/params/BottomUpLocal_r_1_b_4_0.7614.params
 ```
 ## Save image for visualisation
 ```
-# Load a saved model and save the inference images, change the file location and parameter if needed
-python visualize_local_contrast_networks.py \
---dataset 'sirst' \
---val-split 'test' --test-batch-size 32 --eval \
---resume '~/params/BottomUpLocal_r_1_b_4_0.7614.params'
+python visualize_local_contrast_networks.py^
+ --dataset sirst --net-choice MPCMResNetFPN --pyramid-mode Dec^
+ --scale-mode Multiple --pyramid-fuse bottomuplocal^
+ --r 1 --blocks 4^
+ --val-split val --test-batch-size 8 --eval^
+ --resume ~/params/BottomUpLocal_r_1_b_4_0.7614.params
 ```
 
 
