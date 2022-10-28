@@ -157,40 +157,45 @@ b.asnumpy()
 ## Training
 ```
 # Training ALCNet, change the file location and parameter if needed
-!python "/content/drive/MyDrive/Colab Notebooks/open-alcnet/train_alcnet.py" \
+!python "/content/drive/MyDrive/open-alcnet/train_alcnet.py" \
 --dataset 'sirst' --net-choice 'MPCMResNetFPN' --pyramid-mode 'Dec' \
 --scale-mode 'Multiple' --pyramid-fuse 'bottomuplocal' \
 --r 1 --blocks 4 \
 --train-split 'train' --val-split 'val' \
---batch-size 5 --test-batch-size 32 --epochs 50 \
---colab --colab-path '/content/drive/MyDrive/Colab Notebooks/open-alcnet'
+--batch-size 5 --test-batch-size 32 --epochs 3 \
+--colab --colab-path '/content/drive/MyDrive/open-alcnet'
 ```
 ```
 # Resume and train a saved model, change the file location and parameter if needed
-!python "/content/drive/MyDrive/Colab Notebooks/open-alcnet/train_alcnet.py" \
+!python "/content/drive/MyDrive/open-alcnet/train_alcnet.py" \
 --dataset 'sirst' --net-choice 'MPCMResNetFPN' --pyramid-mode 'Dec' \
 --scale-mode 'Multiple' --pyramid-fuse 'bottomuplocal' \
 --r 1 --blocks 4 \
 --train-split 'train' --val-split 'val' \
---batch-size 5 --test-batch-size 32 --epochs 50 \
---colab --colab-path '/content/drive/MyDrive/Colab Notebooks/open-alcnet' \
---resume '/content/drive/MyDrive/Colab Notebooks/open-alcnet/params/BottomUpLocal_r_1_b_4_0.7614.params'
+--batch-size 5 --test-batch-size 32 --epochs 3 \
+--colab --colab-path '/content/drive/MyDrive/open-alcnet'
+--resume '/content/drive/MyDrive/open-alcnet/params/BottomUpLocal_r_1_b_4_0.7614.params'
 ```
 ## Evaluation
 ```
 # Load a saved model and evaluate, change the file location and parameter if needed
-!python "/content/drive/MyDrive/Colab Notebooks/open-alcnet/train_alcnet.py" \
---dataset 'sirst' \
---val-split 'test' --test-batch-size 32 --eval \
---colab --colab-path '/content/drive/MyDrive/Colab Notebooks/open-alcnet' \
---resume '/content/drive/MyDrive/Colab Notebooks/open-alcnet/params/BottomUpLocal_r_1_b_4_0.7614.params'
+!python "/content/drive/MyDrive/open-alcnet/train_alcnet.py" \
+--dataset 'sirst' --net-choice 'MPCMResNetFPN' --pyramid-mode 'Dec' \
+--scale-mode 'Multiple' --pyramid-fuse 'bottomuplocal' \
+--r 1 --blocks 4 \
+--val-split 'val' --test-batch-size 32 --eval \
+--colab --colab-path '/content/drive/MyDrive/open-alcnet' \
+--resume '/content/drive/MyDrive/open-alcnet/params/BottomUpLocal_r_1_b_4_0.7614.params'
 ```
 ## Save image for visualisation
 ```
 # Load a saved model and save the inference images, change the file location and parameter if needed
-!python "/content/drive/MyDrive/Colab Notebooks/open-alcnet/visualize_local_contrast_networks.py" \
---dataset 'sirst' \
+!python "/content/drive/MyDrive/open-alcnet/visualize_local_contrast_networks.py" \
+--dataset 'sirst' --net-choice 'MPCMResNetFPN' --pyramid-mode 'Dec' \
+--scale-mode 'Multiple' --pyramid-fuse 'bottomuplocal' \
+--r 1 --blocks 4 \
 --val-split 'test' --test-batch-size 32 --eval \
---colab --colab-path '/content/drive/MyDrive/Colab Notebooks/open-alcnet' \
---resume '/content/drive/MyDrive/Colab Notebooks/open-alcnet/params/BottomUpLocal_r_1_b_4_0.7614.params'
+--base-size 512 --crop-size 480\
+--colab --colab-path '/content/drive/MyDrive/open-alcnet' \
+--resume '/content/drive/MyDrive/open-alcnet/params/BottomUpLocal_r_1_b_4_0.7614.params'
 ```
