@@ -75,7 +75,7 @@ python train_alcnet.py^
  --dataset sirst --net-choice MPCMResNetFPN --pyramid-mode Dec^
  --scale-mode Multiple --pyramid-fuse bottomuplocal^
  --r 1 --blocks 4^
- --val-split val --batch-size 2 --test-batch-size 8 --epochs 200
+ --val-split val --batch-size 2 --test-batch-size 8 --epochs 50
 ```
 
 Train a saved model
@@ -84,7 +84,7 @@ python train_alcnet.py^
  --dataset sirst --net-choice MPCMResNetFPN --pyramid-mode Dec^
  --scale-mode Multiple --pyramid-fuse bottomuplocal^
  --r 1 --blocks 4^
- --val-split val --batch-size 2 --test-batch-size 8 --epochs 200^
+ --val-split val --batch-size 2 --test-batch-size 8 --epochs 50^
  --resume ~/params/BottomUpLocal_r_1_b_4_0.7614.params
 ```
 
@@ -162,7 +162,7 @@ b.asnumpy()
 --scale-mode 'Multiple' --pyramid-fuse 'bottomuplocal' \
 --r 1 --blocks 4 \
 --train-split 'train' --val-split 'val' \
---batch-size 5 --test-batch-size 32 --epochs 3 \
+--batch-size 5 --test-batch-size 32 --epochs 50 \
 --colab --colab-path '/content/drive/MyDrive/open-alcnet'
 ```
 ```
@@ -172,7 +172,7 @@ b.asnumpy()
 --scale-mode 'Multiple' --pyramid-fuse 'bottomuplocal' \
 --r 1 --blocks 4 \
 --train-split 'train' --val-split 'val' \
---batch-size 5 --test-batch-size 32 --epochs 3 \
+--batch-size 5 --test-batch-size 32 --epochs 50 \
 --colab --colab-path '/content/drive/MyDrive/open-alcnet'
 --resume '/content/drive/MyDrive/open-alcnet/params/BottomUpLocal_r_1_b_4_0.7614.params'
 ```
@@ -183,7 +183,7 @@ b.asnumpy()
 --dataset 'sirst' --net-choice 'MPCMResNetFPN' --pyramid-mode 'Dec' \
 --scale-mode 'Multiple' --pyramid-fuse 'bottomuplocal' \
 --r 1 --blocks 4 \
---val-split 'val' --test-batch-size 32 --eval \
+--val-split 'test' --test-batch-size 32 --eval \
 --colab --colab-path '/content/drive/MyDrive/open-alcnet' \
 --resume '/content/drive/MyDrive/open-alcnet/params/BottomUpLocal_r_1_b_4_0.7614.params'
 ```
