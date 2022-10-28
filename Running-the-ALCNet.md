@@ -60,11 +60,11 @@ Script for generating the prediction images for visualizing the prediction resul
 
 # 2. Running in local host
 
-Activate the environment for MXNet:
+Open the Anaconda prompt then activate the environment for MXNet:
 ```
-conda activate mx
+activate mx
 ```
-Then cd to the location of the script, and change the location as required.
+Then cd to the location of the script. Change the location as required.
 ```
 cd open-alcnet
 ```
@@ -123,7 +123,7 @@ python visualize_local_contrast_networks.py^
 !nvcc -V
 ```
 ```
-# Install MXNet and GluonCV, and change the version of MXNet if the CUDA version is less than 11.2
+# Install MXNet and GluonCV. Change the version of MXNet if the CUDA version is less than 11.2
 !pip install --upgrade mxnet-cu112 gluoncv
 
 #Use this command in case you cannot connect to a GPU runtime
