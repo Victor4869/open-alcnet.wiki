@@ -71,39 +71,39 @@ cd open-alcnet
 ## Training
 Train a new model
 ```
-python train_alcnet.py^
- --dataset sirst --net-choice MPCMResNetFPN --pyramid-mode Dec^
- --scale-mode Multiple --pyramid-fuse bottomuplocal^
- --r 1 --blocks 4^
+python train_alcnet.py\
+ --dataset sirst --net-choice MPCMResNetFPN --pyramid-mode Dec\
+ --scale-mode Multiple --pyramid-fuse bottomuplocal\
+ --r 1 --blocks 4\
  --val-split val --batch-size 2 --test-batch-size 8 --epochs 50
 ```
 
 Train a saved model
 ```
-python train_alcnet.py^
- --dataset sirst --net-choice MPCMResNetFPN --pyramid-mode Dec^
- --scale-mode Multiple --pyramid-fuse bottomuplocal^
- --r 1 --blocks 4^
- --val-split val --batch-size 2 --test-batch-size 8 --epochs 50^
+python train_alcnet.py\
+ --dataset sirst --net-choice MPCMResNetFPN --pyramid-mode Dec\
+ --scale-mode Multiple --pyramid-fuse bottomuplocal\
+ --r 1 --blocks 4\
+ --val-split val --batch-size 2 --test-batch-size 8 --epochs 50\
  --resume ~/params/BottomUpLocal_r_1_b_4_0.7614.params
 ```
 
 ## Evaluation
 ```
-python train_alcnet.py^
- --dataset sirst --net-choice MPCMResNetFPN --pyramid-mode Dec^
- --scale-mode Multiple --pyramid-fuse bottomuplocal^
- --r 1 --blocks 4^
- --val-split val --test-batch-size 8 --eval^
+python train_alcnet.py\
+ --dataset sirst --net-choice MPCMResNetFPN --pyramid-mode Dec\
+ --scale-mode Multiple --pyramid-fuse bottomuplocal\
+ --r 1 --blocks 4\
+ --val-split val --test-batch-size 8 --eval\
  --resume ~/params/BottomUpLocal_r_1_b_4_0.7614.params
 ```
 ## Save image for visualisation
 ```
-python visualize_local_contrast_networks.py^
- --dataset sirst --net-choice MPCMResNetFPN --pyramid-mode Dec^
- --scale-mode Multiple --pyramid-fuse bottomuplocal^
- --r 1 --blocks 4^
- --val-split val --test-batch-size 8 --eval^
+python visualize_local_contrast_networks.py\
+ --dataset sirst --net-choice MPCMResNetFPN --pyramid-mode Dec\
+ --scale-mode Multiple --pyramid-fuse bottomuplocal\
+ --r 1 --blocks 4\
+ --val-split val --test-batch-size 8 --eval\
  --resume ~/params/BottomUpLocal_r_1_b_4_0.7614.params
 ```
 
